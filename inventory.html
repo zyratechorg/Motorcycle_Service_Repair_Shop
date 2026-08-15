@@ -1,0 +1,477 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="red" data-mode="dark" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bikes & Inventory | MotoForge Showroom Floor</title>
+  <meta name="description"
+    content="Browse MotoForge's certified pre-owned and new motorcycle inventory. Cruisers, sportbikes, adventure tourers, and vintage rides.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="image/website-logo.png">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       COMMON HEADER & NAVBAR
+       ========================================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+        <div class="logo-text">
+          MotoForge
+          <span>Service & Repair</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <!-- Home Dropdown -->
+        <div class="nav-item-dropdown">
+          <a href="index.html" class="nav-link" data-i18n="home">
+            Home <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-inline-start: 4px;"></i>
+          </a>
+          <div class="nav-dropdown-menu">
+            <a href="index.html" class="nav-dropdown-item active"><i class="fa-solid fa-house"></i> Home 1 (Classic)</a>
+            <a href="index2.html" class="nav-dropdown-item"><i class="fa-solid fa-gauge-high"></i> Home 2 (Modern)</a>
+          </div>
+        </div>
+
+        <a href="about.html" class="nav-link" data-i18n="about">About Us</a>
+        <a href="services.html" class="nav-link" data-i18n="services">Services & Repair</a>
+        <a href="inventory.html" class="nav-link active" data-i18n="inventory">Bikes & Inventory</a>
+        <a href="contact.html" class="nav-link" data-i18n="contact">Contact Us</a>
+
+        <div class="header-actions">
+          <!-- RTL Switcher -->
+          <button id="rtl-toggle-btn" class="btn btn-outline btn-sm" title="Toggle LTR / RTL">
+            <i class="fa-solid fa-globe"></i>
+            <span>العربية (RTL)</span>
+          </button>
+
+          <!-- Color Theme Switcher Dropdown -->
+          <div class="theme-select-wrapper">
+            <button id="theme-toggle-btn" class="control-btn" title="Choose Accent Color">
+              <i class="fa-solid fa-palette"></i>
+            </button>
+            <div id="theme-dropdown" class="theme-dropdown">
+              <div class="theme-opt" data-set-theme="red">
+                <span class="theme-dot red"></span> Crimson Red
+              </div>
+              <div class="theme-opt" data-set-theme="cyan">
+                <span class="theme-dot cyan"></span> Neon Cyan
+              </div>
+              <div class="theme-opt" data-set-theme="gold">
+                <span class="theme-dot gold"></span> Gold & Amber
+              </div>
+              <div class="theme-opt" data-set-theme="green">
+                <span class="theme-dot green"></span> Kawasaki Green
+              </div>
+              <div class="theme-opt" data-set-theme="purple">
+                <span class="theme-dot purple"></span> Cyber Purple
+              </div>
+            </div>
+          </div>
+
+          <!-- Light / Dark Mode Toggle -->
+          <button id="mode-toggle-btn" class="control-btn" title="Toggle Light/Dark Mode">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+
+          <!-- Login -->
+          <a href="login.html" class="control-btn" title="Login / Register"
+            style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">
+            <i class="fa-solid fa-user"></i>
+          </a>
+
+          <a href="book.html" class="btn btn-primary btn-sm" data-i18n="book">Book Service</a>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <div class="nav-toggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         SECTION 1: PAGE HERO
+         ========================================== -->
+    <section class="hero" style="min-height: 45vh; background-image: none; background-color: var(--primary);">
+      <div class="container hero-content"
+        style="text-align: center; margin-inline: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
+        <span class="section-label" style="color: white; border-color: rgba(255,255,255,0.3);">Showroom Floor</span>
+        <h1 class="chrome-text" style="color: white; -webkit-text-fill-color: white;">Hand-Inspected
+          <em>Motorcycles</em></h1>
+        <p class="hero-description" style="margin-inline: auto; color: rgba(255,255,255,0.9);">Cruisers, Sportbikes,
+          Adventure Tourers, and Vintage Customs. All backed by warranty.</p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2: INTERACTIVE FILTER BAR
+         ========================================== -->
+    <section class="section" style="padding-bottom: 0;">
+      <div class="container">
+        <div class="quick-booking-bar" style="margin-top: 0;">
+          <div style="display:flex; flex-wrap:wrap; gap:1rem; align-items:center; justify-content:space-between;">
+            <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+              <button class="btn btn-primary filter-btn active" data-filter="all">All Bikes</button>
+              <button class="btn btn-outline filter-btn" data-filter="cruiser">Cruisers</button>
+              <button class="btn btn-outline filter-btn" data-filter="sport">Sportbikes</button>
+              <button class="btn btn-outline filter-btn" data-filter="adv">Adventure / ADV</button>
+              <button class="btn btn-outline filter-btn" data-filter="vintage">Vintage & Customs</button>
+            </div>
+            <div style="font-family:var(--font-alt); font-size:0.9rem; color:var(--text-muted);">
+              Showing 6 Available Machines
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 3: FEATURED BIKES GRID
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="card-grid">
+          <!-- Bike 1 -->
+          <div class="bike-card" data-category="cruiser">
+            <div class="bike-card-image"
+              style="background-image: url('image/9BssfXxX454F2nhD_oSn3Iyf0CxSU2YbG0aPSSE7Q--3X2o1jzdGvWdQTti5gKZm2_qCwvSV-HmKmDzSpGzW6LMOnadEn6t9rXeZTYubWvUZo-6_Vy1LOnz5OVTcQIE7XCOyg20y5ChRDQkK9EAM6aWWelx4t6XwdWkK-3RYGorY4YxT-9.jpg');">
+              <span class="bike-card-badge">Certified Pre-Owned</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2024 Road King Cruiser V-Twin</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 1,868cc</span>
+                <span><i class="fa-solid fa-road"></i> 1,200 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Vivid Black</span>
+              </div>
+              <p>Stage 2 Screamin' Eagle upgrade, Vance & Hines exhaust system, and custom high-rise bars. Pure rumble.
+              </p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$19,850 <small>+ tax & reg</small></div>
+                <button class="btn btn-outline btn-sm open-modal-btn" data-modal-title="2024 Road King Cruiser Specs"
+                  data-modal-body="1,868cc Milwaukee-Eight engine, 6-speed Cruise Drive transmission, ABS brakes, cruise control, leather saddlebags, fully serviced with new synth oil.">Quick
+                  View</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bike 2 -->
+          <div class="bike-card" data-category="sport">
+            <div class="bike-card-image"
+              style="background-image: url('image/A4dgfNxvY4_cSAZ4wzwRkrBUTkkr7p3JtEXPLIxrVUp3izooZeFGhfaBHUzhXevvV4ZEEqqcZSws0FJnCznpjj6HUFtzxl4kbMP_-TwtYlvgGMptuQbfnHo2E6V9fYQuad-Wo-Dxv_T3WqzsUeg-qoPh5NmEY-8zMasyD73QubeOxPtvtm.jpg');">
+              <span class="bike-card-badge">New Arrival</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2025 Apex RS 1000 SuperSport</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 998cc Inline-4</span>
+                <span><i class="fa-solid fa-road"></i> 0 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Racing Red</span>
+              </div>
+              <p>205 HP track beast equipped with bi-directional quickshifter, Brembo Stylema calipers, and 6-axis IMU.
+              </p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$17,499 <small>+ tax & reg</small></div>
+                <button class="btn btn-outline btn-sm open-modal-btn" data-modal-title="2025 Apex RS 1000 Specs"
+                  data-modal-body="205 HP @ 13,500 RPM, 998cc DOHC liquid-cooled inline-4, launch control, cornering ABS, TFT dashboard, factory 2-year warranty.">Quick
+                  View</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bike 3 -->
+          <div class="bike-card" data-category="adv">
+            <div class="bike-card-image"
+              style="background-image: url('image/E8qqgQO-SdKn8LigMWouzds7YBSZ49JZFLDclqOMDYQjkJ4vi0_y2jqyM4QnD5MIx21PXgD-5ZncaOLsxGomvLleJLISBZIx5QhKGlSIZpAGhFQ0EM1tzyNJqYfwiMK5e3tTozzyfxoA1SgjWxMxnG03BhqJmHG9fNJC4FVznrupAm5orE.jpg');">
+              <span class="bike-card-badge">Certified Pre-Owned</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2023 TrailMaster 1250 ADV</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 1,254cc Boxer</span>
+                <span><i class="fa-solid fa-road"></i> 4,500 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Alpine White</span>
+              </div>
+              <p>Full aluminum pannier set, crash bars, electronic dynamic ESA suspension, and heated grips. Overland
+                ready.</p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$15,200 <small>+ tax & reg</small></div>
+                <button class="btn btn-outline btn-sm open-modal-btn" data-modal-title="2023 TrailMaster 1250 Specs"
+                  data-modal-body="1,254cc twin-cylinder boxer engine, 136 HP, shift-cam technology, 30L long-range fuel tank, full crash armor and skid plate.">Quick
+                  View</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bike 4 -->
+          <div class="bike-card" data-category="vintage">
+            <div class="bike-card-image"
+              style="background-image: url('image/G5-cZZPSbo-64O6brC3LWyRDUh3DrNd1Wk3NbfB30a1t4vvE93EGAqM3VCWfjs_vtnl3z_YW_PSETSdpfSbxwTDTCNPSZJxtHHryefOct6WnqlNlOjmfHK57NnB6rfDGef56FxOlGgqFJji2CCHrhJQhXKnm-YlBH5co_lY9BVfDsFRVEr.jpg');">
+              <span class="bike-card-badge">Custom Restomod</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>1978 CB750 Cafe Racer</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 736cc Inline-4</span>
+                <span><i class="fa-solid fa-road"></i> 850 mi (Post-Rebuild)</span>
+                <span><i class="fa-solid fa-palette"></i> Brushed Steel</span>
+              </div>
+              <p>Full ground-up frame restoration, Mikuni flat-slide carbs, custom leather seat, and Motogadget digital
+                wiring.</p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$11,500 <small>+ tax & reg</small></div>
+                <button class="btn btn-outline btn-sm open-modal-btn" data-modal-title="1978 CB750 Restomod Specs"
+                  data-modal-body="Rebuilt 736cc SOHC engine, custom 4-into-1 exhaust, m-unit digital wiring harness, clip-on bars, custom powder-coated frame.">Quick
+                  View</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bike 5 -->
+          <div class="bike-card" data-category="cruiser">
+            <div class="bike-card-image"
+              style="background-image: url('image/GKdLCoEDujhiJh8xAq28yCBdv89ltqoMngrvqpe46urQ4zSlIexn10mwet8OXsaxCv1r4kB1PoQjAsUDqY4DB9YEhvf8_P3X0mBLsh76CfPVgAzS6U1_oDTgpW4np-ns4Dr91XI_43E6Siyl4hUZTR2ZnqouezxycWEwhtxx3sPzc8CkJ8.jpg');">
+              <span class="bike-card-badge">Certified Pre-Owned</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2022 Scout Bobber Custom</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 1,133cc V-Twin</span>
+                <span><i class="fa-solid fa-road"></i> 3,100 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Matte Bronze</span>
+              </div>
+              <p>Low-slung aggressive stance, chopped fenders, bar-end mirrors, and shorty exhaust. Urban cruiser.</p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$12,900 <small>+ tax & reg</small></div>
+                <button class="btn btn-outline btn-sm open-modal-btn" data-modal-title="2022 Scout Bobber Specs"
+                  data-modal-body="1,133cc liquid-cooled V-Twin, 100 HP, 6-speed transmission, USB charging port, solo seat, low 25.6 in seat height.">Quick
+                  View</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bike 6 -->
+          <div class="bike-card" data-category="sport">
+            <div class="bike-card-image"
+              style="background-image: url('image/GMy1EiLLiTlow8zP1GZoLhYWKyKlvuL46nPF2OWXS9mrkchcLRAT_Gb2V4Eak1dBSeJWptDNV_e3b-ZX6BW68jUBfUHQhplFZDRY5o0gZU50hqRpe6U0A4pPbzvbPKmgKweCuUbmG_BcL8h-afaw9FFPT7fEyVx9LkBgIXCnAa4mNyYuDy.jpg');">
+              <span class="bike-card-badge">Brand New</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2025 Ninja ZX-6R Performance</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 636cc Inline-4</span>
+                <span><i class="fa-solid fa-road"></i> 0 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Lime Green</span>
+              </div>
+              <p>High-revving supersport engine, KTRC traction control, Showa SFF-BP front fork, and LED twin
+                headlights.</p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$11,999 <small>+ tax & reg</small></div>
+                <button class="btn btn-outline btn-sm open-modal-btn" data-modal-title="2025 Ninja ZX-6R Specs"
+                  data-modal-body="636cc DOHC inline-4, assist & slipper clutch, power modes, smartphone connectivity via RIDEOLOGY app.">Quick
+                  View</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: 100-POINT INSPECTION PROGRAM
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Quality Assurance</span>
+          <h2>Our 100-Point Pre-Owned Certification</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-stethoscope"></i></div>
+            <h3>Compression & Leakdown</h3>
+            <p>Every engine undergoes cylinder compression and leakdown testing to verify piston ring integrity.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+            <h3>Electrical & Charging</h3>
+            <p>Full voltage check, stator output measurement, ECU scan for hidden error codes, and battery load test.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-gauge"></i></div>
+            <h3>Brakes & Suspension</h3>
+            <p>Rotor thickness micrometer check, brake line pressure test, fork seal leak inspection, and shock damping
+              test.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-road"></i></div>
+            <h3>15-Mile Road Test</h3>
+            <p>Master technician test ride evaluating gear engagement, clutch feel, high-speed stability, and brake
+              tracking.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5: TRADE-IN & FINANCING TOOL
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Financing Made Easy</span>
+          <h2>Trade-In & Monthly Payment Estimator</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="calculator-box">
+          <div class="calc-grid">
+            <div class="form-group">
+              <label>Vehicle Price ($)</label>
+              <input type="number" class="form-control" value="15000">
+            </div>
+            <div class="form-group">
+              <label>Down Payment / Trade Value ($)</label>
+              <input type="number" class="form-control" value="3000">
+            </div>
+            <div class="form-group">
+              <label>Loan Term (Months)</label>
+              <select class="form-control">
+                <option value="36">36 Months</option>
+                <option value="48" selected>48 Months</option>
+                <option value="60">60 Months</option>
+              </select>
+            </div>
+          </div>
+          <div class="calc-result-box">
+            <span style="font-family:var(--font-alt); font-size:0.85rem; color:var(--text-muted);">Estimated Monthly
+              Payment</span>
+            <div class="calc-total">$285 / mo</div>
+            <p style="font-size:0.8rem; color:var(--text-dim);">* Based on 6.99% APR for qualified buyers. Instant
+              online credit approvals available.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 6: TEST DRIVE CTA BANNER
+         ========================================== -->
+    <section class="section section-alt text-center">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Take it for a spin</span>
+          <h2>Schedule a Test Ride Today</h2>
+          <div class="racing-stripe-center"></div>
+          <p>Must possess a valid motorcycle license endorsement and helmet. Call (717) 555-0142 to reserve your
+            machine.</p>
+          <div style="margin-top: 2rem;">
+            <a href="contact.html" class="btn btn-primary btn-lg"><i class="fa-solid fa-calendar-check"></i> Book
+              Private Viewing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       COMMON FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+            <div class="logo-text">
+              MotoForge
+              <span>Service & Repair</span>
+            </div>
+          </a>
+          <p>Rider-owned and operated since 1992. Premier motorcycle servicing, dyno tuning, custom builds, and
+            certified pre-owned sales.</p>
+          <div style="margin-block: 1rem;">
+            <span class="shop-status-badge">Checking Status...</span>
+          </div>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services & Repair</a></li>
+            <li><a href="inventory.html">Bikes & Inventory</a></li>
+            <li><a href="contact.html">Contact & Directions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Synthetic Oil Change</a></li>
+            <li><a href="services.html">Brake Pad & Fluid Flush</a></li>
+            <li><a href="services.html">Tire Mounting & Balance</a></li>
+            <li><a href="services.html">ECU Dyno Remapping</a></li>
+            <li><a href="services.html">Custom Upgrades</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Shop Hours</h4>
+          <ul class="footer-links">
+            <li><span>Tue - Fri: 9:00 AM - 6:00 PM</span></li>
+            <li><span>Saturday: 9:00 AM - 4:00 PM</span></li>
+            <li><span>Sun - Mon: Closed (Ride Days)</span></li>
+            <li style="margin-top: 1rem;"><strong>Call: (717) 555-0142</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 MotoForge Service & Repair Shop. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Quick View Modal -->
+  <div id="global-modal" class="modal-overlay">
+    <div class="modal-box">
+      <span class="modal-close">&times;</span>
+      <h3 id="modal-title">Motorcycle Specs</h3>
+      <p id="modal-body" style="margin-top: 1rem; color: var(--text-muted);"></p>
+      <div style="margin-top: 1.5rem; text-align: end;">
+        <a href="contact.html" class="btn btn-primary btn-sm">Inquire About This Bike</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+
+  <button id="back-to-top" class="btn btn-primary" title="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+</body>
+
+</html>
+

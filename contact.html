@@ -1,0 +1,424 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="red" data-mode="dark" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Directions | MotoForge Service & Repair</title>
+  <meta name="description"
+    content="Get in touch with MotoForge motorcycle workshop. View hours, phone numbers, map directions, and submit an inquiry.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="image/website-logo.png">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       COMMON HEADER & NAVBAR
+       ========================================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+        <div class="logo-text">
+          MotoForge
+          <span>Service & Repair</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <!-- Home Dropdown -->
+        <div class="nav-item-dropdown">
+          <a href="index.html" class="nav-link" data-i18n="home">
+            Home <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-inline-start: 4px;"></i>
+          </a>
+          <div class="nav-dropdown-menu">
+            <a href="index.html" class="nav-dropdown-item active"><i class="fa-solid fa-house"></i> Home 1 (Classic)</a>
+            <a href="index2.html" class="nav-dropdown-item"><i class="fa-solid fa-gauge-high"></i> Home 2 (Modern)</a>
+          </div>
+        </div>
+
+        <a href="about.html" class="nav-link" data-i18n="about">About Us</a>
+        <a href="services.html" class="nav-link" data-i18n="services">Services & Repair</a>
+        <a href="inventory.html" class="nav-link" data-i18n="inventory">Bikes & Inventory</a>
+        <a href="contact.html" class="nav-link active" data-i18n="contact">Contact Us</a>
+
+        <div class="header-actions">
+          <!-- RTL Switcher -->
+          <button id="rtl-toggle-btn" class="btn btn-outline btn-sm" title="Toggle LTR / RTL">
+            <i class="fa-solid fa-globe"></i>
+            <span>العربية (RTL)</span>
+          </button>
+
+          <!-- Color Theme Switcher Dropdown -->
+          <div class="theme-select-wrapper">
+            <button id="theme-toggle-btn" class="control-btn" title="Choose Accent Color">
+              <i class="fa-solid fa-palette"></i>
+            </button>
+            <div id="theme-dropdown" class="theme-dropdown">
+              <div class="theme-opt" data-set-theme="red">
+                <span class="theme-dot red"></span> Crimson Red
+              </div>
+              <div class="theme-opt" data-set-theme="cyan">
+                <span class="theme-dot cyan"></span> Neon Cyan
+              </div>
+              <div class="theme-opt" data-set-theme="gold">
+                <span class="theme-dot gold"></span> Gold & Amber
+              </div>
+              <div class="theme-opt" data-set-theme="green">
+                <span class="theme-dot green"></span> Kawasaki Green
+              </div>
+              <div class="theme-opt" data-set-theme="purple">
+                <span class="theme-dot purple"></span> Cyber Purple
+              </div>
+            </div>
+          </div>
+
+          <!-- Light / Dark Mode Toggle -->
+          <button id="mode-toggle-btn" class="control-btn" title="Toggle Light/Dark Mode">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+
+          <!-- Login -->
+          <a href="login.html" class="control-btn" title="Login / Register"
+            style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">
+            <i class="fa-solid fa-user"></i>
+          </a>
+
+          <a href="book.html" class="btn btn-primary btn-sm" data-i18n="book">Book Service</a>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <div class="nav-toggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         SECTION 1: PAGE HERO
+         ========================================== -->
+    <section class="hero" style="min-height: 45vh; background-image: none; background-color: var(--primary);">
+      <div class="container hero-content"
+        style="text-align: center; margin-inline: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
+        <span class="section-label" style="color: white; border-color: rgba(255,255,255,0.3);">Connect With Us</span>
+        <h1 class="chrome-text" style="color: white; -webkit-text-fill-color: white;">Get in <em>Touch</em></h1>
+        <p class="hero-description" style="margin-inline: auto; color: rgba(255,255,255,0.9);">Questions about a service
+          package, bike inventory, or emergency towing? We're here six days a week.</p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2: INTERACTIVE CONTACT FORM
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Direct Message</span>
+          <h2>Send Us an Inquiry</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="quick-booking-bar" style="margin-top:0;">
+          <form style="display:grid; grid-template-columns: 1fr 1fr; gap:1.25rem;">
+            <div class="form-group">
+              <label>Your Full Name</label>
+              <input type="text" class="form-control" placeholder="Alex Morgan" required>
+            </div>
+
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" class="form-control" placeholder="alex@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" class="form-control" placeholder="(717) 555-0199">
+            </div>
+
+            <div class="form-group">
+              <label>Subject / Topic</label>
+              <select class="form-control" required>
+                <option value="">Select Topic</option>
+                <option value="service">Service & Repair Quote</option>
+                <option value="inventory">Bike Purchase / Trade-in Inquiry</option>
+                <option value="dyno">ECU & Dyno Tuning</option>
+                <option value="parts">Parts & Accessories Order</option>
+                <option value="towing">Emergency Towing Request</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="grid-column: 1 / -1;">
+              <label>Message Content</label>
+              <textarea class="form-control" rows="4"
+                placeholder="Tell us how we can help you or describe your motorcycle..."></textarea>
+            </div>
+
+            <div style="grid-column: 1 / -1; text-align: center; margin-top: 1rem;">
+              <button type="submit" class="btn btn-primary btn-lg"><i class="fa-solid fa-paper-plane"></i> Send
+                Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 3: CONTACT INFORMATION CARDS
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Direct Lines</span>
+          <h2>Reach Us Directly</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-phone"></i></div>
+            <h3>Shop Phone</h3>
+            <p style="font-weight:700; color:var(--text-main); font-size:1.1rem; margin-block:0.5rem;">(717) 555-0142
+            </p>
+            <p style="font-size:0.85rem; color:var(--text-dim);">Tue - Sat during business hours</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-truck-pickup"></i></div>
+            <h3>24/7 Roadside Towing</h3>
+            <p style="font-weight:700; color:var(--primary); font-size:1.1rem; margin-block:0.5rem;">(717) 555-TOWS</p>
+            <p style="font-size:0.85rem; color:var(--text-dim);">Dedicated motorcycle transport van</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-envelope"></i></div>
+            <h3>Email Support</h3>
+            <p style="font-weight:700; color:var(--text-main); font-size:1rem; margin-block:0.5rem;">
+              service@motoforge.com</p>
+            <p style="font-size:0.85rem; color:var(--text-dim);">Fast replies within 24 business hours</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <h3>Workshop Address</h3>
+            <p style="font-weight:700; color:var(--text-main); font-size:1rem; margin-block:0.5rem;">4821 Thunder Rd</p>
+            <p style="font-size:0.85rem; color:var(--text-dim);">Steelton, PA 17113</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: OPERATING HOURS & LIVE STATUS
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Opening Schedule</span>
+          <h2>Weekly Operating Hours</h2>
+          <div class="racing-stripe-center"></div>
+          <div style="margin-top: 1rem;">
+            <span class="shop-status-badge">Checking Status...</span>
+          </div>
+        </div>
+
+        <div
+          style="max-width: 600px; margin: 0 auto; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 2rem;">
+          <ul class="price-list">
+            <li>
+              <div class="service-name">Tuesday - Friday</div>
+              <div class="service-price">9:00 AM - 6:00 PM</div>
+            </li>
+            <li>
+              <div class="service-name">Saturday</div>
+              <div class="service-price">9:00 AM - 4:00 PM</div>
+            </li>
+            <li>
+              <div class="service-name">Sunday - Monday</div>
+              <div class="service-price" style="color:var(--text-dim);">CLOSED (Group Ride Days)</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5: INTERACTIVE MAP & DIRECTIONS
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Find Us</span>
+          <h2>Map & Directions</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div
+          style="height: 380px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); overflow: hidden; position: relative;">
+          <iframe width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+            src="https://maps.google.com/maps?width=100%25&amp;height=100%25&amp;hl=en&amp;q=Steelton,%20PA+(MotoForge)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+            style="border:0; position:absolute; top:0; left:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 6: COMPREHENSIVE FAQ ACCORDION
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Help Center</span>
+          <h2>Frequently Asked Questions</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item active">
+            <div class="faq-header">
+              <span>What should I bring for a test ride?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-body">
+              To test ride any new or certified pre-owned motorcycle, you must bring a valid motorcycle endorsement on
+              your driver's license, proof of insurance, a DOT helmet, and proper riding gear (jacket, pants, and
+              closed-toe footwear).
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>Do you accept motorcycle trade-ins?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-body">
+              Yes! Bring your current motorcycle into the shop for an instant 20-minute inspection. We provide
+              transparent trade appraisals applicable directly toward any bike in our showroom.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>How long does an oil change take?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-body">
+              Most synthetic oil and filter changes take under 45 minutes, during which our technician also performs a
+              15-point tire, chain, brake, and fluid safety inspection.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>Do you offer nationwide motorcycle shipping?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-body">
+              Yes. We partner with specialized enclosed motorcycle carriers to ship bikes anywhere within the
+              continental United States.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>Can I order OEM replacement parts through MotoForge?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-body">
+              Absolutely. We stock hundreds of OEM filters, spark plugs, pads, and gaskets, and can special order any
+              factory part with 2-3 day delivery.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>What payment methods do you accept?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-body">
+              We accept all major credit cards (Visa, MasterCard, Amex, Discover), cash, certified cashier's checks, and
+              offer flexible financing plans.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       COMMON FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+            <div class="logo-text">
+              MotoForge
+              <span>Service & Repair</span>
+            </div>
+          </a>
+          <p>Rider-owned and operated since 1992. Premier motorcycle servicing, dyno tuning, custom builds, and
+            certified pre-owned sales.</p>
+          <div style="margin-block: 1rem;">
+            <span class="shop-status-badge">Checking Status...</span>
+          </div>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services & Repair</a></li>
+            <li><a href="inventory.html">Bikes & Inventory</a></li>
+            <li><a href="contact.html">Contact & Directions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Synthetic Oil Change</a></li>
+            <li><a href="services.html">Brake Pad & Fluid Flush</a></li>
+            <li><a href="services.html">Tire Mounting & Balance</a></li>
+            <li><a href="services.html">ECU Dyno Remapping</a></li>
+            <li><a href="services.html">Custom Upgrades</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Shop Hours</h4>
+          <ul class="footer-links">
+            <li><span>Tue - Fri: 9:00 AM - 6:00 PM</span></li>
+            <li><span>Saturday: 9:00 AM - 4:00 PM</span></li>
+            <li><span>Sun - Mon: Closed (Ride Days)</span></li>
+            <li style="margin-top: 1rem;"><strong>Call: (717) 555-0142</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 MotoForge Service & Repair Shop. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <button id="back-to-top" class="btn btn-primary" title="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+</body>
+
+</html>
+

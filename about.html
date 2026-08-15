@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="red" data-mode="dark" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | MotoForge Service & Master Repair Crew</title>
+  <meta name="description"
+    content="Learn about MotoForge's 30+ year history, our master certified mechanics, state-of-the-art facility, and community rides.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="image/website-logo.png">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       COMMON HEADER & NAVBAR
+       ========================================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+        <div class="logo-text">
+          MotoForge
+          <span>Service & Repair</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <!-- Home Dropdown -->
+        <div class="nav-item-dropdown">
+          <a href="index.html" class="nav-link" data-i18n="home">
+            Home <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-inline-start: 4px;"></i>
+          </a>
+          <div class="nav-dropdown-menu">
+            <a href="index.html" class="nav-dropdown-item active"><i class="fa-solid fa-house"></i> Home 1 (Classic)</a>
+            <a href="index2.html" class="nav-dropdown-item"><i class="fa-solid fa-gauge-high"></i> Home 2 (Modern)</a>
+          </div>
+        </div>
+
+        <a href="about.html" class="nav-link active" data-i18n="about">About Us</a>
+        <a href="services.html" class="nav-link" data-i18n="services">Services & Repair</a>
+        <a href="inventory.html" class="nav-link" data-i18n="inventory">Bikes & Inventory</a>
+        <a href="contact.html" class="nav-link" data-i18n="contact">Contact Us</a>
+
+        <div class="header-actions">
+          <!-- RTL Switcher -->
+          <button id="rtl-toggle-btn" class="btn btn-outline btn-sm" title="Toggle LTR / RTL">
+            <i class="fa-solid fa-globe"></i>
+            <span>العربية (RTL)</span>
+          </button>
+
+          <!-- Color Theme Switcher Dropdown -->
+          <div class="theme-select-wrapper">
+            <button id="theme-toggle-btn" class="control-btn" title="Choose Accent Color">
+              <i class="fa-solid fa-palette"></i>
+            </button>
+            <div id="theme-dropdown" class="theme-dropdown">
+              <div class="theme-opt" data-set-theme="red">
+                <span class="theme-dot red"></span> Crimson Red
+              </div>
+              <div class="theme-opt" data-set-theme="cyan">
+                <span class="theme-dot cyan"></span> Neon Cyan
+              </div>
+              <div class="theme-opt" data-set-theme="gold">
+                <span class="theme-dot gold"></span> Gold & Amber
+              </div>
+              <div class="theme-opt" data-set-theme="green">
+                <span class="theme-dot green"></span> Kawasaki Green
+              </div>
+              <div class="theme-opt" data-set-theme="purple">
+                <span class="theme-dot purple"></span> Cyber Purple
+              </div>
+            </div>
+          </div>
+
+          <!-- Light / Dark Mode Toggle -->
+          <button id="mode-toggle-btn" class="control-btn" title="Toggle Light/Dark Mode">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+
+          <!-- Login -->
+          <a href="login.html" class="control-btn" title="Login / Register"
+            style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">
+            <i class="fa-solid fa-user"></i>
+          </a>
+
+          <a href="book.html" class="btn btn-primary btn-sm" data-i18n="book">Book Service</a>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <div class="nav-toggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         SECTION 1: PAGE HERO
+         ========================================== -->
+    <section class="hero" style="min-height: 45vh; background-image: none; background-color: var(--primary);">
+      <div class="container hero-content"
+        style="text-align: center; margin-inline: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
+        <span class="section-label" style="color: white; border-color: rgba(255,255,255,0.3);">About MotoForge</span>
+        <h1 class="chrome-text" style="color: white; -webkit-text-fill-color: white;">Our Legacy of <em>Speed &
+            Precision</em></h1>
+        <p class="hero-description" style="margin-inline: auto; color: rgba(255,255,255,0.9);">From a small two-bay
+          garage in 1992 to a 10,000 sq ft premier motorcycle engineering hub.</p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2: HERITAGE & GROWTH TIMELINE
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Our Story</span>
+          <h2>30+ Years of Passion & Wrenches</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="feature-card">
+            <img src="image/1992%20-%20The%20Beginning.png" alt="1992 The Beginning"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>1992 - The Beginning</h3>
+            <p>Founded by Mike Callahan in a leased two-bay garage with a hand-painted sign and a passion for V-twins.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <img src="image/2004%20-%20Facility%20Expansion.png" alt="2004 Facility Expansion"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>2004 - Facility Expansion</h3>
+            <p>Moved into our custom 10,000 sq ft facility adding a 6-lift service department and dyno tuning bay.</p>
+          </div>
+
+          <div class="feature-card">
+            <img src="image/2015%20-%20Master%20Dyno%20Center.png" alt="2015 Master Dyno Center"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>2015 - Master Dyno Center</h3>
+            <p>Equipped our workshop with state-of-the-art Dynojet load-bearing equipment for precision engine mapping.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <img src="image/2026%20-%20Regional%20Premier%20Shop.png" alt="2026 Regional Premier Shop"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>2026 - Regional Premier Shop</h3>
+            <p>Over 15,000 motorcycles serviced, certified pre-owned showroom, and an active community of 2,000+ riders.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 3: MASTER MECHANICS & CREW
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Meet The Crew</span>
+          <h2>Master Technicians & Staff</h2>
+          <div class="racing-stripe-center"></div>
+          <p>Every member of our team rides daily and treats your bike like their own personal machine.</p>
+        </div>
+
+        <div class="card-grid">
+          <!-- Member 1 -->
+          <div class="service-card" style="text-align: center;">
+            <div class="testimonial-avatar"
+              style="width: 90px; height: 90px; margin: 0 auto 1.5rem; font-size: 2.2rem;">
+              <i class="fa-solid fa-user-gear"></i>
+            </div>
+            <h3>Mike Callahan</h3>
+            <p style="color: var(--primary); font-weight: 700; margin-bottom: 0.5rem;">Founder & Head Tech</p>
+            <p>35+ years turning wrenches. Certified master builder specializing in engine rebuilds, custom frames, and
+              vintage restoration.</p>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="service-card" style="text-align: center;">
+            <div class="testimonial-avatar"
+              style="width: 90px; height: 90px; margin: 0 auto 1.5rem; font-size: 2.2rem;">
+              <i class="fa-solid fa-user-check"></i>
+            </div>
+            <h3>Tony Reyes</h3>
+            <p style="color: var(--primary); font-weight: 700; margin-bottom: 0.5rem;">Service Manager</p>
+            <p>Factory-certified on Harley, BMW, and Ducati. Over 18 years running precision service bays and electrical
+              diagnostics.</p>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="service-card" style="text-align: center;">
+            <div class="testimonial-avatar"
+              style="width: 90px; height: 90px; margin: 0 auto 1.5rem; font-size: 2.2rem;">
+              <i class="fa-solid fa-sliders"></i>
+            </div>
+            <h3>Elena Vance</h3>
+            <p style="color: var(--primary); font-weight: 700; margin-bottom: 0.5rem;">Lead Dyno & ECU Specialist</p>
+            <p>Expert in electronic fuel injection tuning, ECU remapping, quickshifter setup, and racetrack telemetry
+              setup.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: FACILITY & WORKSHOP TOUR
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Inside MotoForge</span>
+          <h2>Our Workshop & Showroom</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/0ONrs6cgvl-LOrFdrWoYqRmxfNLH1ho783mLXDDH67WNTyIos1WxozYtH57fUOH7CDdc5uIuWagyDcs3ORHb_kNv7SSHY1Gsjxfmk8k-isiivb-vOfOrWtTJ8feuFUDgFVz8EpM3Q6GIM_LBXxbwUs22YIYRN9Ow3rWEr61GnYrIj5hNs3.jpg');">
+            </div>
+            <div class="bike-card-body" style="padding: 1.25rem;">
+              <h3>Showroom Floor</h3>
+              <p style="font-size:0.85rem; color:var(--text-muted);">100+ bikes on display spanning cruisers,
+                sportbikes, and ADV touring machines.</p>
+            </div>
+          </div>
+
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/1BJbeQHFd_pP7qN81nR0wEsGC5u4WqE9d9JzmiUSZ35j0YciW6ciVECAbJ21SClONNPvdHc37UZVUNXczhEHAK1lCzX3ZCwio2qsvPdVMWLdQiTmZ8xnmpIARPyS5eRo_DYVjd8e1DpPUu19LA_Fu0KkmLvuQuKxR1y-PyTpKGVaW-voXC.jpg');">
+            </div>
+            <div class="bike-card-body" style="padding: 1.25rem;">
+              <h3>6-Lift Service Bay</h3>
+              <p style="font-size:0.85rem; color:var(--text-muted);">Equipped with hydraulic lifts, pneumatic tools, and
+                dedicated fluid recovery systems.</p>
+            </div>
+          </div>
+
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/2SNjiOJ1kQ4XgVNqW0iGilb-jRcIbgdTv2a50EbXSvwP7ve1kxRQ8r9YCDKts06hE0d2FQF-_0neZ59sen5bxL4WksXZEhGCcKoZnfeGJ9l7UdwQ8bBPV_eAnTOzCP6ZoJTBcCybdMTYFndYfJAXGFm1egyhRn_LWH-iiI1nKns_kFcgvf.jpg');">
+            </div>
+            <div class="bike-card-body" style="padding: 1.25rem;">
+              <h3>Dyno Tuning Cell</h3>
+              <p style="font-size:0.85rem; color:var(--text-muted);">Dynojet load-control dyno chamber for precise
+                horsepower and torque mapping.</p>
+            </div>
+          </div>
+
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/38v5vCekN14KojuAIjzqv2vT0Jrj3DFYqot2ubwpFi6FM-xvqvhZUYKM0Ge_683ffj_EE69tn2TxTKrHT1fHA6PDv8VxbhQGGpmMm9RDPnmpAOMKSY-5EtWC8vLsv0lUMY5xG1IIawanBcH5s_gN4mRL2QV69UazBfzZwm1TMHvgvNA9rp.jpg');">
+            </div>
+            <div class="bike-card-body" style="padding: 1.25rem;">
+              <h3>Gear & Parts Lounge</h3>
+              <p style="font-size:0.85rem; color:var(--text-muted);">Helmets, jackets, exhaust displays, and coffee bar
+                for visiting riders.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5: COMMUNITY & EVENTS
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Community</span>
+          <h2>Weekly Rides & Events</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid">
+          <div class="feature-card" style="text-align: inset-start;">
+            <div class="feature-card-icon"><i class="fa-solid fa-route"></i></div>
+            <h3>Saturday Morning Group Rides</h3>
+            <p>Every Saturday at 8:00 AM, we assemble at the shop for scenic backroad routes. All rider experience
+              levels welcome.</p>
+          </div>
+
+          <div class="feature-card" style="text-align: inset-start;">
+            <div class="feature-card-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h3>Annual Charity Rally</h3>
+            <p>Every September, over 250 riders join our charity ride supporting local veteran & emergency responder
+              programs.</p>
+          </div>
+
+          <div class="feature-card" style="text-align: inset-start;">
+            <div class="feature-card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>Rider Safety & Maintenance Workshops</h3>
+            <p>Free monthly evening seminars covering pre-ride safety checks, chain tensioning, and emergency roadside
+              repairs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 6: CERTIFICATIONS & PARTNERS
+         ========================================== -->
+    <section class="section">
+      <div class="container text-center">
+        <div class="section-header">
+          <span class="section-label">Certified Standard</span>
+          <h2>Authorized Brand Partnerships</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4" style="align-items: center;">
+          <div class="service-card"><i class="fa-solid fa-shield-cat"
+              style="font-size: 2.5rem; color: var(--primary);"></i>
+            <h4 style="margin-top:0.5rem;">Harley-Davidson</h4>
+          </div>
+          <div class="service-card"><i class="fa-solid fa-motorcycle"
+              style="font-size: 2.5rem; color: var(--primary);"></i>
+            <h4 style="margin-top:0.5rem;">Yamaha Genuine</h4>
+          </div>
+          <div class="service-card"><i class="fa-solid fa-bolt" style="font-size: 2.5rem; color: var(--primary);"></i>
+            <h4 style="margin-top:0.5rem;">Dynojet Approved</h4>
+          </div>
+          <div class="service-card"><i class="fa-solid fa-compact-disc"
+              style="font-size: 2.5rem; color: var(--primary);"></i>
+            <h4 style="margin-top:0.5rem;">Brembo Official</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       COMMON FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+            <div class="logo-text">
+              MotoForge
+              <span>Service & Repair</span>
+            </div>
+          </a>
+          <p>Rider-owned and operated since 1992. Premier motorcycle servicing, dyno tuning, custom builds, and
+            certified pre-owned sales.</p>
+          <div style="margin-block: 1rem;">
+            <span class="shop-status-badge">Checking Status...</span>
+          </div>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services & Repair</a></li>
+            <li><a href="inventory.html">Bikes & Inventory</a></li>
+            <li><a href="contact.html">Contact & Directions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Synthetic Oil Change</a></li>
+            <li><a href="services.html">Brake Pad & Fluid Flush</a></li>
+            <li><a href="services.html">Tire Mounting & Balance</a></li>
+            <li><a href="services.html">ECU Dyno Remapping</a></li>
+            <li><a href="services.html">Custom Upgrades</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Shop Hours</h4>
+          <ul class="footer-links">
+            <li><span>Tue - Fri: 9:00 AM - 6:00 PM</span></li>
+            <li><span>Saturday: 9:00 AM - 4:00 PM</span></li>
+            <li><span>Sun - Mon: Closed (Ride Days)</span></li>
+            <li style="margin-top: 1rem;"><strong>Call: (717) 555-0142</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 MotoForge Service & Repair Shop. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <button id="back-to-top" class="btn btn-primary" title="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+</body>
+
+</html>
+

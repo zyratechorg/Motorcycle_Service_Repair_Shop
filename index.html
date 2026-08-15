@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="red" data-mode="dark" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotoForge Service | 2026 Precision Motorcycle Repair & Showroom</title>
+  <meta name="description"
+    content="Premier motorcycle service, certified pre-owned bikes, custom builds, and repair shop. Rider-owned since 1992.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="image/website-logo.png">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       COMMON HEADER & NAVBAR
+       ========================================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+        <div class="logo-text">
+          MotoForge
+          <span>Service & Repair</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <!-- Home Dropdown -->
+        <div class="nav-item-dropdown">
+          <a href="index.html" class="nav-link active" data-i18n="home">
+            Home <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-inline-start: 4px;"></i>
+          </a>
+          <div class="nav-dropdown-menu">
+            <a href="index.html" class="nav-dropdown-item active"><i class="fa-solid fa-house"></i> Home 1 (Classic)</a>
+            <a href="index2.html" class="nav-dropdown-item"><i class="fa-solid fa-gauge-high"></i> Home 2 (Modern)</a>
+          </div>
+        </div>
+
+        <a href="about.html" class="nav-link" data-i18n="about">About Us</a>
+        <a href="services.html" class="nav-link" data-i18n="services">Services & Repair</a>
+        <a href="inventory.html" class="nav-link" data-i18n="inventory">Bikes & Inventory</a>
+        <a href="contact.html" class="nav-link" data-i18n="contact">Contact Us</a>
+
+        <div class="header-actions">
+          <!-- RTL Switcher -->
+          <button id="rtl-toggle-btn" class="btn btn-outline btn-sm" title="Toggle LTR / RTL">
+            <i class="fa-solid fa-globe"></i>
+            <span>العربية (RTL)</span>
+          </button>
+
+          <!-- Color Theme Switcher Dropdown -->
+          <div class="theme-select-wrapper">
+            <button id="theme-toggle-btn" class="control-btn" title="Choose Accent Color">
+              <i class="fa-solid fa-palette"></i>
+            </button>
+            <div id="theme-dropdown" class="theme-dropdown">
+              <div class="theme-opt" data-set-theme="red">
+                <span class="theme-dot red"></span> Crimson Red
+              </div>
+              <div class="theme-opt" data-set-theme="cyan">
+                <span class="theme-dot cyan"></span> Neon Cyan
+              </div>
+              <div class="theme-opt" data-set-theme="gold">
+                <span class="theme-dot gold"></span> Gold & Amber
+              </div>
+              <div class="theme-opt" data-set-theme="green">
+                <span class="theme-dot green"></span> Kawasaki Green
+              </div>
+              <div class="theme-opt" data-set-theme="purple">
+                <span class="theme-dot purple"></span> Cyber Purple
+              </div>
+            </div>
+          </div>
+
+          <!-- Light / Dark Mode Toggle -->
+          <button id="mode-toggle-btn" class="control-btn" title="Toggle Light/Dark Mode">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+
+          <!-- Login -->
+          <a href="login.html" class="control-btn" title="Login / Register"
+            style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">
+            <i class="fa-solid fa-user"></i>
+          </a>
+
+          <a href="book.html" class="btn btn-primary btn-sm" data-i18n="book">Book Service</a>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <div class="nav-toggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         SECTION 1: HERO SHOWCASE
+         ========================================== -->
+    <section class="hero"
+      style="background-image: url('image/-O8Yq_OxTpcOdmoiP2ANZx-OXiJoI1h8imb-_ELaWQQg802fFuAwtfVz2JPieLaq8pgNdV7gzqbuQLzC2jJBGrkb6ImoMhH8ZmAxmtAH_tbGw2O4EvCfHwq-GtKTq4RXkgevqnVR6bZ4BRt0a8iQ6Qubw1wOau4JMcl4wqRwWBQ1rtz_Lq.jpg'); min-height: 100vh;">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content"
+          style="text-align: center; margin-inline: auto; display: flex; flex-direction: column; align-items: center;">
+          <div class="hero-badge">
+            <i class="fa-solid fa-certificate"></i>
+            <span>Est. 1992 &bull; Master Technicians &bull; 100% Guaranteed</span>
+          </div>
+          <h1 class="chrome-text" data-i18n="heroTitle">Born to <em>Ride</em>, Built to <em>Perform</em></h1>
+          <p class="hero-description" data-i18n="heroDesc">
+            Precision motorcycle servicing, certified pre-owned bikes, dyno tuning, and high-performance custom builds.
+            Rider-owned and operated since 1992.
+          </p>
+          <div class="hero-buttons">
+            <a href="services.html" class="btn btn-primary btn-lg"><i class="fa-solid fa-wrench"></i> Schedule
+              Service</a>
+            <a href="inventory.html" class="btn btn-outline btn-lg"><i class="fa-solid fa-motorcycle"></i> Explore
+              Inventory</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2: QUICK BOOKING BAR
+         ========================================== -->
+    <div class="container">
+      <div class="quick-booking-bar" style="margin-top: 2rem;">
+        <form class="booking-form-inline">
+          <div class="form-group">
+            <label><i class="fa-solid fa-motorcycle primary-text"></i> Motorcycle Brand</label>
+            <select class="form-control" required>
+              <option value="">Select Make</option>
+              <option value="harley">Harley-Davidson</option>
+              <option value="yamaha">Yamaha</option>
+              <option value="honda">Honda</option>
+              <option value="kawasaki">Kawasaki</option>
+              <option value="bmw">BMW Motorrad</option>
+              <option value="ducati">Ducati</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label><i class="fa-solid fa-gears primary-text"></i> Service Type</label>
+            <select class="form-control" required>
+              <option value="">Select Service</option>
+              <option value="oil">Full Oil & Filter Change</option>
+              <option value="tune">Annual Maintenance Tune-Up</option>
+              <option value="tire">Tire Swap & Balancing</option>
+              <option value="brake">Brake Service & Flush</option>
+              <option value="dyno">ECU & Dyno Tuning</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label><i class="fa-solid fa-calendar-days primary-text"></i> Preferred Date</label>
+            <input type="date" class="form-control" required>
+          </div>
+          <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Book Now</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         SECTION 3: FEATURED BIKES SHOWCASE
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Showroom Floor</span>
+          <h2>Featured Motorcycles</h2>
+          <div class="racing-stripe-center"></div>
+          <p>Hand-inspected, fully serviced, and ready to hit the open road. Backed by our 30-day powertrain warranty.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <!-- Bike 1 -->
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/3BXg_bJ__8N6y97nFup8YIPeGp01E8xBec8DIapsiPjp4t0dqBXEqaDIkvqjjjLp-2Xed2Ojz5b5XJQHrAARsUy098CBCR_QkZtP4wCu3zUuDMd15o4M-osLpB3elr1ePB9_IL_vqtgdzXcUveU8d26eT3lJW6YVo5aZjRMQg2jZz9pUlN.jpg');">
+              <span class="bike-card-badge">Certified Pre-Owned</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2024 Iron Road Cruiser V-Twin</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 1,868cc</span>
+                <span><i class="fa-solid fa-road"></i> 1,200 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Midnight Black</span>
+              </div>
+              <p>Stage 2 Screamin' Eagle upgrade, Vance & Hines exhaust system, and custom high-rise bars. Pure rumble.
+              </p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$19,850 <small>+ tax & registration</small></div>
+                <a href="inventory.html" class="btn btn-outline btn-sm">Details <i
+                    class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bike 2 -->
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/6wFTfcgK8FJBJH2egqR1HyjYC7OL1k9j0eTBsp4pTnjzT4iiO5jrdLEVriObUnI0O36ZG0eaE6fcqLYLxo0CPqmaIQ3RDJ0VAT9FUPshjXPSdBQe50vAGHlOAEdLzUcQVNlx61HuVHh9fLV40TFoT-WwryFK-3mlDB1M-joP2oOB-IlxAN.jpg');">
+              <span class="bike-card-badge">Brand New</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2025 Apex RS 1000 SuperSport</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 998cc Inline-4</span>
+                <span><i class="fa-solid fa-road"></i> 0 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Racing Crimson</span>
+              </div>
+              <p>205 HP beast equipped with bi-directional quickshifter, Brembo Stylema calipers, and 6-axis IMU
+                electronics.</p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$17,499 <small>+ tax & registration</small></div>
+                <a href="inventory.html" class="btn btn-outline btn-sm">Details <i
+                    class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bike 3 -->
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/K_p6_luCkQvwfU_WtC4L5kNeK3fW7TORBNYBGQxPdKr4J6NuRNE4eAB9Fu-JYgiElMCJ0dBhfb2CerLjQsjSeAFMsez5C6w6aAreUtBCzjmY_kYBcmnynYXxbWsCQ6aVXGtqRi9jLQdNlTg76SeDwZSE3maPZZDMpCE1oaQao8Eo1_iWxl.jpg');">
+              <span class="bike-card-badge">Certified Pre-Owned</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2023 TrailMaster 1250 ADV</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 1,254cc Boxer</span>
+                <span><i class="fa-solid fa-road"></i> 4,500 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Alpine White</span>
+              </div>
+              <p>Full aluminum pannier set, crash bars, electronic dynamic ESA suspension, and heated grips. Overland
+                ready.</p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$15,200 <small>+ tax & registration</small></div>
+                <a href="inventory.html" class="btn btn-outline btn-sm">Details <i
+                    class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: CORE SERVICES GRID
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Master Workshop</span>
+          <h2>Our Core Services</h2>
+          <div class="racing-stripe-center"></div>
+          <p>From quick oil changes to full engine overhauls and dyno tuning, our factory-certified technicians handle
+            it all.</p>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="service-card">
+            <img src="image/Oil & Fluid Service.png" alt="Oil & Fluid Service"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 180px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3>Oil & Fluid Service</h3>
+            <p>Full synthetic oil, OEM filter replacement, multi-point inspection, and fluid checks for all major makes.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <img src="image/Brakes & Suspension.png" alt="Brakes & Suspension"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 180px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3>Brakes & Suspension</h3>
+            <p>Brake pad replacement, rotor machining, fork seal replacement, and custom suspension tuning for optimal
+              handling.</p>
+          </div>
+
+          <div class="service-card">
+            <img src="image/ECU & Dyno Tuning.png" alt="ECU & Dyno Tuning"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 180px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3>ECU & Dyno Tuning</h3>
+            <p>In-house Dynojet tuning, ECU remapping, air-fuel ratio optimization, and maximum horsepower unlocks.</p>
+          </div>
+
+          <div class="service-card">
+            <img src="image/Custom Upgrades.png" alt="Custom Upgrades"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 180px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3>Custom Upgrades</h3>
+            <p>Aftermarket exhaust installation, handlebar swaps, LED lighting kits, and full custom aesthetic builds.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5: WHY CHOOSE US
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">The MotoForge Difference</span>
+          <h2>Why Riders Choose MotoForge</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="feature-card">
+            <img src="image/30+ Years Experience.png" alt="30+ Years Experience"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>30+ Years Experience</h3>
+            <p>Serving the riding community since 1992 with uncompromised craftsmanship and dedication.</p>
+          </div>
+
+          <div class="feature-card">
+            <img src="image/Certified Master Techs.png" alt="Certified Master Techs"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>Certified Master Techs</h3>
+            <p>Our team holds factory master certifications across Harley, Japanese, and European brands.</p>
+          </div>
+
+          <div class="feature-card">
+            <img src="image/Warranty Guaranteed.png" alt="Warranty Guaranteed"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>Warranty Guaranteed</h3>
+            <p>All service work and genuine parts installed come backed by our 12-month / 12,000-mile warranty.</p>
+          </div>
+
+          <div class="feature-card">
+            <img src="image/Fast Turnaround.png" alt="Fast Turnaround"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>Fast Turnaround</h3>
+            <p>Same-week appointments for routine servicing to keep you out on the road where you belong.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 6: CUSTOMER REVIEWS
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Rider Feedback</span>
+          <h2>What Our Customers Say</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"MotoForge fixed a electrical gremlin on my Street Glide that two other shops
+              failed to solve. Honest mechanics, transparent pricing, and top-tier service!"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar"><img src="image/avatar1.jpg" alt="Marcus Vance"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+              <div>
+                <strong>Marcus Vance</strong>
+                <span style="display:block; font-size:0.8rem; color:var(--text-dim);">Harley Street Glide Rider</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Had my Yamaha R1 dyno tuned here. Gained 14 HP to the rear wheel and throttle
+              response is butter smooth. Best motorcycle shop in town hands down!"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar"><img src="image/avatar2.jpg" alt="Elena Rostova"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+              <div>
+                <strong>Elena Rostova</strong>
+                <span style="display:block; font-size:0.8rem; color:var(--text-dim);">Yamaha YZF-R1 Rider</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Bought my certified pre-owned BMW GS from MotoForge. The bike looked brand new,
+              came with a fresh service, and the financing process was seamless."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar"><img src="image/avatar3.jpg" alt="David Miller"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+              <div>
+                <strong>David Miller</strong>
+                <span style="display:block; font-size:0.8rem; color:var(--text-dim);">BMW R1250GS Rider</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- ==========================================
+       COMMON FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+            <div class="logo-text">
+              MotoForge
+              <span>Service & Repair</span>
+            </div>
+          </a>
+          <p>Rider-owned and operated since 1992. Premier motorcycle servicing, dyno tuning, custom builds, and
+            certified pre-owned sales.</p>
+          <div style="margin-block: 1rem;">
+            <span class="shop-status-badge">Checking Status...</span>
+          </div>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services & Repair</a></li>
+            <li><a href="inventory.html">Bikes & Inventory</a></li>
+            <li><a href="contact.html">Contact & Directions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Synthetic Oil Change</a></li>
+            <li><a href="services.html">Brake Pad & Fluid Flush</a></li>
+            <li><a href="services.html">Tire Mounting & Balance</a></li>
+            <li><a href="services.html">ECU Dyno Remapping</a></li>
+            <li><a href="services.html">Custom Upgrades</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Shop Hours</h4>
+          <ul class="footer-links">
+            <li><span>Tue - Fri: 9:00 AM - 6:00 PM</span></li>
+            <li><span>Saturday: 9:00 AM - 4:00 PM</span></li>
+            <li><span>Sun - Mon: Closed (Ride Days)</span></li>
+            <li style="margin-top: 1rem;"><strong>Call: (717) 555-0142</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 MotoForge Service & Repair Shop. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Quick View Modal -->
+  <div id="global-modal" class="modal-overlay">
+    <div class="modal-box">
+      <span class="modal-close">&times;</span>
+      <h3 id="modal-title">Motorcycle Details</h3>
+      <p id="modal-body" style="margin-top: 1rem; color: var(--text-muted);"></p>
+      <div style="margin-top: 1.5rem; text-align: end;">
+        <a href="contact.html" class="btn btn-primary btn-sm">Inquire About This Bike</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+
+  <button id="back-to-top" class="btn btn-primary" title="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+</body>
+
+</html>

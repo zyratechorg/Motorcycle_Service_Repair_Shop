@@ -1,0 +1,416 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="red" data-mode="dark" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services & Repair | MotoForge Master Workshop</title>
+  <meta name="description"
+    content="Explore MotoForge's motorcycle service packages, real-time cost calculator, ECU dyno tuning, and book your service online.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="image/website-logo.png">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       COMMON HEADER & NAVBAR
+       ========================================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+        <div class="logo-text">
+          MotoForge
+          <span>Service & Repair</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <!-- Home Dropdown -->
+        <div class="nav-item-dropdown">
+          <a href="index.html" class="nav-link" data-i18n="home">
+            Home <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-inline-start: 4px;"></i>
+          </a>
+          <div class="nav-dropdown-menu">
+            <a href="index.html" class="nav-dropdown-item active"><i class="fa-solid fa-house"></i> Home 1 (Classic)</a>
+            <a href="index2.html" class="nav-dropdown-item"><i class="fa-solid fa-gauge-high"></i> Home 2 (Modern)</a>
+          </div>
+        </div>
+
+        <a href="about.html" class="nav-link" data-i18n="about">About Us</a>
+        <a href="services.html" class="nav-link active" data-i18n="services">Services & Repair</a>
+        <a href="inventory.html" class="nav-link" data-i18n="inventory">Bikes & Inventory</a>
+        <a href="contact.html" class="nav-link" data-i18n="contact">Contact Us</a>
+
+        <div class="header-actions">
+          <!-- RTL Switcher -->
+          <button id="rtl-toggle-btn" class="btn btn-outline btn-sm" title="Toggle LTR / RTL">
+            <i class="fa-solid fa-globe"></i>
+            <span>العربية (RTL)</span>
+          </button>
+
+          <!-- Color Theme Switcher Dropdown -->
+          <div class="theme-select-wrapper">
+            <button id="theme-toggle-btn" class="control-btn" title="Choose Accent Color">
+              <i class="fa-solid fa-palette"></i>
+            </button>
+            <div id="theme-dropdown" class="theme-dropdown">
+              <div class="theme-opt" data-set-theme="red">
+                <span class="theme-dot red"></span> Crimson Red
+              </div>
+              <div class="theme-opt" data-set-theme="cyan">
+                <span class="theme-dot cyan"></span> Neon Cyan
+              </div>
+              <div class="theme-opt" data-set-theme="gold">
+                <span class="theme-dot gold"></span> Gold & Amber
+              </div>
+              <div class="theme-opt" data-set-theme="green">
+                <span class="theme-dot green"></span> Kawasaki Green
+              </div>
+              <div class="theme-opt" data-set-theme="purple">
+                <span class="theme-dot purple"></span> Cyber Purple
+              </div>
+            </div>
+          </div>
+
+          <!-- Light / Dark Mode Toggle -->
+          <button id="mode-toggle-btn" class="control-btn" title="Toggle Light/Dark Mode">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+
+          <!-- Login -->
+          <a href="login.html" class="control-btn" title="Login / Register"
+            style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">
+            <i class="fa-solid fa-user"></i>
+          </a>
+
+          <a href="book.html" class="btn btn-primary btn-sm" data-i18n="book">Book Service</a>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <div class="nav-toggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         SECTION 1: PAGE HERO
+         ========================================== -->
+    <section class="hero" style="min-height: 45vh; background-image: none; background-color: var(--primary);">
+      <div class="container hero-content"
+        style="text-align: center; margin-inline: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
+        <span class="section-label" style="color: white; border-color: rgba(255,255,255,0.3);">Master Workshop</span>
+        <h1 class="chrome-text" style="color: white; -webkit-text-fill-color: white;">Precision Engineering &
+          <em>Service</em></h1>
+        <p class="hero-description" style="margin-inline: auto; color: rgba(255,255,255,0.9);">Transparent pricing,
+          factory-trained mechanics, and Dynojet certified tuning.</p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2: REPAIR & DIAGNOSTICS BREAKDOWN
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Capabilities</span>
+          <h2>Service & Technical Capabilities</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="service-card">
+            <img src="image/Electrical Diagnostics.png" alt="Electrical Diagnostics"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 160px; object-fit: cover; margin: -2.25rem -2.25rem 1.25rem -2.25rem; display: block;">
+            <h3>Electrical Diagnostics</h3>
+            <p>Advanced OBD2 computer diagnostics, wiring harness fault tracing, stator & battery charging system
+              checks.</p>
+          </div>
+
+          <div class="service-card">
+            <img src="image/Engine Overhauls.png" alt="Engine Overhauls"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 160px; object-fit: cover; margin: -2.25rem -2.25rem 1.25rem -2.25rem; display: block;">
+            <h3>Engine Overhauls</h3>
+            <p>Complete top & bottom end rebuilds, valve clearance adjustment, cylinder honing, and gasket replacement.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <img src="image/Dyno Tuning %26 Fueling.png" alt="Dyno Tuning & Fueling"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 160px; object-fit: cover; margin: -2.25rem -2.25rem 1.25rem -2.25rem; display: block;">
+            <h3>Dyno Tuning & Fueling</h3>
+            <p>Dynojet chassis dyno tuning, Power Commander mapping, flash tuning, and air-fuel ratio sensor
+              calibration.</p>
+          </div>
+
+          <div class="service-card">
+            <img src="image/Tires %26 Chain Drive.png" alt="Tires & Chain Drive"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 160px; object-fit: cover; margin: -2.25rem -2.25rem 1.25rem -2.25rem; display: block;">
+            <h3>Tires & Chain Drive</h3>
+            <p>Computerized tire mounting & dynamic balancing, sprocket replacements, and chain tensioning/lubrication.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 3: TRANSPARENT PRICING PACKAGES
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Transparent Rates</span>
+          <h2>Standard Maintenance Pricing</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid">
+          <div class="service-card">
+            <h3>Routine Service Packages</h3>
+            <ul class="price-list" style="margin-top: 1.5rem;">
+              <li>
+                <div class="service-name">Full Synthetic Oil & Filter <small>Includes 15-point safety inspection</small>
+                </div>
+                <div class="service-price">$89 - $125</div>
+              </li>
+              <li>
+                <div class="service-name">Tire Mounting & Balance <small>Per tire (Labor + dynamic weight
+                    balance)</small></div>
+                <div class="service-price">$60 / tire</div>
+              </li>
+              <li>
+                <div class="service-name">Brake Flush & Pad Service <small>Dual calipers, DOT 4 synth fluid</small>
+                </div>
+                <div class="service-price">$149</div>
+              </li>
+              <li>
+                <div class="service-name">Chain & Sprocket Service <small>Cleaning, lube, alignment & tension</small>
+                </div>
+                <div class="service-price">$55</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <h3>Advanced Engineering</h3>
+            <ul class="price-list" style="margin-top: 1.5rem;">
+              <li>
+                <div class="service-name">ECU Custom Flash & Dyno Tune <small>Full power band optimization</small></div>
+                <div class="service-price">$299</div>
+              </li>
+              <li>
+                <div class="service-name">Valve Clearance Adjustment <small>Shims, gaskets & compression test</small>
+                </div>
+                <div class="service-price">$350 - $550</div>
+              </li>
+              <li>
+                <div class="service-name">Fork Seal & Suspension Rebuild <small>Fluid replacement & sag
+                    adjustment</small></div>
+                <div class="service-price">$220</div>
+              </li>
+              <li>
+                <div class="service-name">Pre-Purchase Bike Inspection <small>100-point full mechanical report</small>
+                </div>
+                <div class="service-price">$120</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: INTERACTIVE COST CALCULATOR
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Interactive Estimator</span>
+          <h2>Instant Service Cost Calculator</h2>
+          <div class="racing-stripe-center"></div>
+          <p>Estimate your motorcycle service costs in real time before booking!</p>
+        </div>
+
+        <div class="calculator-box">
+          <form id="cost-calculator-form">
+            <div class="calc-grid">
+              <div class="form-group">
+                <label>Primary Service Package</label>
+                <select id="calc-service" class="form-control">
+                  <option value="oil">Synthetic Oil & Filter Change ($85)</option>
+                  <option value="full">Annual Full Service Tune-Up ($250)</option>
+                  <option value="tires">Dual Tire Swap & Balance ($120)</option>
+                  <option value="brakes">Brake System Overhaul ($160)</option>
+                  <option value="ecu">ECU Dyno Mapping ($299)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Motorcycle Engine Size</label>
+                <select id="calc-engine" class="form-control">
+                  <option value="small">Small (Up to 500cc)</option>
+                  <option value="mid" selected>Mid-Size (501cc - 1000cc)</option>
+                  <option value="large">Large / Heavy Cruiser (1001cc - 1800cc)</option>
+                  <option value="heavy">Super-Heavy / Custom Touring (1800cc+)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Optional Service Add-Ons</label>
+                <div style="display:flex; flex-direction:column; gap:0.5rem; margin-top:0.5rem;">
+                  <label><input type="checkbox" class="calc-addon" value="35"> Chain Lube & Adjustment (+$35)</label>
+                  <label><input type="checkbox" class="calc-addon" value="45"> Battery Test & Charging Port
+                    (+$45)</label>
+                  <label><input type="checkbox" class="calc-addon" value="65"> Air Filter Upgrade (+$65)</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-result-box">
+              <span
+                style="font-family:var(--font-alt); text-transform:uppercase; font-size:0.85rem; color:var(--text-muted);">Estimated
+                Service Total</span>
+              <div id="calc-total-display" class="calc-total">$85</div>
+              <p style="font-size:0.8rem; color:var(--text-dim);">* Final quote verified upon shop inspection. Taxes and
+                specialty fluids extra.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5: CUSTOM FABRICATION & UPGRADES
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Custom Builds</span>
+          <h2>Custom Fabrication & Performance</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-volume-high"></i></div>
+            <h3>Exhaust Systems</h3>
+            <p>Vance & Hines, AkrapoviÄ, and custom stainless headers with heat wrapping.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3>LED Conversions</h3>
+            <p>High-lumen projector LED headlights, integrated tail lights, and accent lighting.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-chair"></i></div>
+            <h3>Ergonomics & Seats</h3>
+            <p>Custom handlebar risers, forward controls, gel seat inserts, and passenger backrests.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card-icon"><i class="fa-solid fa-shield"></i></div>
+            <h3>Armor & Luggage</h3>
+            <p>Engine crash bars, skid plates, saddlebag mounts, and quick-release luggage racks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================
+         SECTION 7: SERVICE GUARANTEE
+         ========================================== -->
+    <section class="section section-alt text-center">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Peace of Mind</span>
+          <h2>The MotoForge Service Guarantee</h2>
+          <div class="racing-stripe-center"></div>
+          <p>We stand behind every bolt turned. All work carries a 12-month / 12,000-mile parts & labor warranty.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       COMMON FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+            <div class="logo-text">
+              MotoForge
+              <span>Service & Repair</span>
+            </div>
+          </a>
+          <p>Rider-owned and operated since 1992. Premier motorcycle servicing, dyno tuning, custom builds, and
+            certified pre-owned sales.</p>
+          <div style="margin-block: 1rem;">
+            <span class="shop-status-badge">Checking Status...</span>
+          </div>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services & Repair</a></li>
+            <li><a href="inventory.html">Bikes & Inventory</a></li>
+            <li><a href="contact.html">Contact & Directions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Synthetic Oil Change</a></li>
+            <li><a href="services.html">Brake Pad & Fluid Flush</a></li>
+            <li><a href="services.html">Tire Mounting & Balance</a></li>
+            <li><a href="services.html">ECU Dyno Remapping</a></li>
+            <li><a href="services.html">Custom Upgrades</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Shop Hours</h4>
+          <ul class="footer-links">
+            <li><span>Tue - Fri: 9:00 AM - 6:00 PM</span></li>
+            <li><span>Saturday: 9:00 AM - 4:00 PM</span></li>
+            <li><span>Sun - Mon: Closed (Ride Days)</span></li>
+            <li style="margin-top: 1rem;"><strong>Call: (717) 555-0142</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 MotoForge Service & Repair Shop. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <button id="back-to-top" class="btn btn-primary" title="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+</body>
+
+</html>
+

@@ -1,0 +1,490 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="red" data-mode="dark" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotoForge Modern Showcase | Home 2 Performance Workshop</title>
+  <meta name="description"
+    content="MotoForge Home 2 - Modern high-performance motorcycle workshop, dyno tuning, custom builds, and new arrivals showcase.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="image/website-logo.png">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       COMMON HEADER & NAVBAR WITH HOME DROPDOWN
+       ========================================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+        <div class="logo-text">
+          MotoForge
+          <span>Service & Repair</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <!-- Home Dropdown -->
+        <div class="nav-item-dropdown">
+          <a href="index.html" class="nav-link active" data-i18n="home">
+            Home <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-inline-start: 4px;"></i>
+          </a>
+          <div class="nav-dropdown-menu">
+            <a href="index.html" class="nav-dropdown-item active"><i class="fa-solid fa-house"></i> Home 1 (Classic)</a>
+            <a href="index2.html" class="nav-dropdown-item"><i class="fa-solid fa-gauge-high"></i> Home 2 (Modern)</a>
+          </div>
+        </div>
+
+        <a href="about.html" class="nav-link" data-i18n="about">About Us</a>
+        <a href="services.html" class="nav-link" data-i18n="services">Services & Repair</a>
+        <a href="inventory.html" class="nav-link" data-i18n="inventory">Bikes & Inventory</a>
+        <a href="contact.html" class="nav-link" data-i18n="contact">Contact Us</a>
+
+        <div class="header-actions">
+          <!-- RTL Switcher -->
+          <button id="rtl-toggle-btn" class="btn btn-outline btn-sm" title="Toggle LTR / RTL">
+            <i class="fa-solid fa-globe"></i>
+            <span>العربية (RTL)</span>
+          </button>
+
+          <!-- Color Theme Switcher Dropdown -->
+          <div class="theme-select-wrapper">
+            <button id="theme-toggle-btn" class="control-btn" title="Choose Accent Color">
+              <i class="fa-solid fa-palette"></i>
+            </button>
+            <div id="theme-dropdown" class="theme-dropdown">
+              <div class="theme-opt" data-set-theme="red">
+                <span class="theme-dot red"></span> Crimson Red
+              </div>
+              <div class="theme-opt" data-set-theme="cyan">
+                <span class="theme-dot cyan"></span> Neon Cyan
+              </div>
+              <div class="theme-opt" data-set-theme="gold">
+                <span class="theme-dot gold"></span> Gold & Amber
+              </div>
+              <div class="theme-opt" data-set-theme="green">
+                <span class="theme-dot green"></span> Kawasaki Green
+              </div>
+              <div class="theme-opt" data-set-theme="purple">
+                <span class="theme-dot purple"></span> Cyber Purple
+              </div>
+            </div>
+          </div>
+
+          <!-- Light / Dark Mode Toggle -->
+          <button id="mode-toggle-btn" class="control-btn" title="Toggle Light/Dark Mode">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+
+          <!-- Login -->
+          <a href="login.html" class="control-btn" title="Login / Register"
+            style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">
+            <i class="fa-solid fa-user"></i>
+          </a>
+
+          <a href="book.html" class="btn btn-primary btn-sm" data-i18n="book">Book Service</a>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <div class="nav-toggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         SECTION 1: HERO SHOWCASE (HOME 2 VARIATION)
+         ========================================== -->
+    <section class="hero" style="background-image: url('image/home2.png'); min-height: 100vh;">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content"
+          style="text-align: center; margin-inline: auto; display: flex; flex-direction: column; align-items: center;">
+          <div class="hero-badge">
+            <i class="fa-solid fa-fire"></i>
+            <span>Home 2 Showcase &bull; Next-Gen Dyno Tuning & Performance</span>
+          </div>
+          <h1 class="chrome-text">Engineered for <em>Pure Adrenaline</em></h1>
+          <p class="hero-description" style="margin-inline: auto;">
+            Experience state-of-the-art ECU remapping, custom exhaust fabrication, and race-grade suspension tuning.
+            Your ultimate motorcycle performance hub.
+          </p>
+          <div class="hero-buttons" style="justify-content: center;">
+            <a href="services.html" class="btn btn-primary btn-lg"><i class="fa-solid fa-bolt"></i> Dyno Tune Quote</a>
+            <a href="inventory.html" class="btn btn-outline btn-lg"><i class="fa-solid fa-motorcycle"></i> Showroom
+              Floor</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2: PREMIUM BOOKING EXPERIENCE
+         ========================================== -->
+    <section class="section section-dark"
+      style="background: linear-gradient(135deg, var(--bg-body), var(--bg-card)); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <div class="premium-booking-grid">
+
+          <div class="premium-booking-intro">
+            <span class="section-label" style="color: var(--primary);">Priority Service</span>
+            <h2>Book Your Slot</h2>
+            <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2rem;">Skip the queue. Reserve your
+              bay today and get premium, personalized attention from our Master Techs.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Free Multi-Point Inspection</li>
+              <li><i class="fa-solid fa-check"></i> Same-Day Service Available</li>
+              <li><i class="fa-solid fa-check"></i> 12-Month Warranty on Labor</li>
+            </ul>
+          </div>
+
+          <div class="premium-booking-form-wrapper">
+            <form>
+              <div class="form-row">
+                <div class="form-group">
+                  <label
+                    style="font-size: 0.8rem; letter-spacing: 1px; margin-bottom: 0.5rem; display: block; color: var(--text-muted); font-weight: 700;">SELECT
+                    MAKE</label>
+                  <select class="form-control" required>
+                    <option value="">Choose Brand</option>
+                    <option>Harley-Davidson</option>
+                    <option>Yamaha</option>
+                    <option>Honda</option>
+                    <option>Kawasaki</option>
+                    <option>BMW Motorrad</option>
+                    <option>Ducati</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label
+                    style="font-size: 0.8rem; letter-spacing: 1px; margin-bottom: 0.5rem; display: block; color: var(--text-muted); font-weight: 700;">SERVICE
+                    TYPE</label>
+                  <select class="form-control" required>
+                    <option value="">Select Service</option>
+                    <option>ECU Dyno Tune ($299)</option>
+                    <option>Full Synthetic Oil Change ($89)</option>
+                    <option>Tire Swap & Balance ($60)</option>
+                    <option>Brake System Overhaul ($149)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label
+                    style="font-size: 0.8rem; letter-spacing: 1px; margin-bottom: 0.5rem; display: block; color: var(--text-muted); font-weight: 700;">PREFERRED
+                    DATE</label>
+                  <input type="date" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label
+                    style="font-size: 0.8rem; letter-spacing: 1px; margin-bottom: 0.5rem; display: block; color: var(--text-muted); font-weight: 700;">PHONE
+                    NUMBER</label>
+                  <input type="tel" placeholder="(555) 000-0000" class="form-control" required>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary"
+                style="width: 100%; height: 55px; font-size: 1.1rem; letter-spacing: 1px; text-transform: uppercase; margin-top: 1rem;">Confirm
+                Reservation <i class="fa-solid fa-arrow-right" style="margin-left: 0.5rem;"></i></button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 3: DYNO TUNING & HIGH PERFORMANCE SHOWCASE
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Dynojet Certified</span>
+          <h2>In-House Dyno & Performance Lab</h2>
+          <div class="racing-stripe-center"></div>
+          <p>Unlock hidden horsepower, smooth out flat spots in your torque curve, and optimize throttle response with
+            custom flash tunes.</p>
+        </div>
+
+        <div class="card-grid">
+          <div class="service-card">
+            <img src="image/Stage 1 Air & Exhaust Tune.png" alt="Stage 1 Air & Exhaust Tune"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 180px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3>Stage 1 Air & Exhaust Tune</h3>
+            <p>High-flow air intake installation, slip-on exhaust, and fuel map reflash. Gain +8 to +12 HP with perfect
+              AFR ratios.</p>
+          </div>
+
+          <div class="service-card">
+            <img src="image/Stage 2 Camshaft & Engine Upgrade.png" alt="Stage 2 Camshaft & Engine Upgrade"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 180px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3>Stage 2 Camshaft & Engine Upgrade</h3>
+            <p>Performance cams, heavy-duty valve springs, adjustable pushrods, and custom dyno mapping for maximum
+              mid-range torque.</p>
+          </div>
+
+          <div class="service-card">
+            <img src="image/Track Day Quickshifter & Launch Control.png" alt="Track Day Quickshifter & Launch Control"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 180px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3>Track Day Quickshifter & Launch Control</h3>
+            <p>Bi-directional quickshifter setup, pit lane speed limiters, auto-blipper activation, and launch control
+              programming.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: HOT OFF THE FLOOR (NEW ARRIVALS)
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">New Arrivals</span>
+          <h2>Hot Off The Showroom Floor</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid">
+          <!-- Bike 1 -->
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/LJi2c02zpqchlmxcv-nf9MhRNc7WioIkajM7V2co3cDLnfsMH0TRHY9j5u5omiZwKNk-yr5iPJicLfEZhYi6JfijDZ7IBBcKlbOrH4kYY0HDtzJ8LBp8hVFBS0cEz_9PFtUipT7xPZea0Qf3dazrMrlvwRBbXQTwDt-gJRfM1Chw3blS_6.jpg');">
+              <span class="bike-card-badge">Certified Pre-Owned</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2024 Street Glide Special V-Twin</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 1,868cc</span>
+                <span><i class="fa-solid fa-road"></i> 1,800 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Black Denim</span>
+              </div>
+              <p>Boom! Box GTS infotainment, stretched saddlebags, Rockford Fosgate speakers, and Stage 1 intake.</p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$22,400 <small>+ tax & reg</small></div>
+                <a href="inventory.html" class="btn btn-outline btn-sm">Explore <i
+                    class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bike 2 -->
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/NTbsHUudGm71BTBqC3KXf2_PExobMoRaQBrU_lSERg5THDTIsbkobdsU0gdnJFQqLs2WJ6h0olHbY35ePZmZbIOw3jcN1d_nWF7tvUg40zRVUEFttStgrzb7H_hynF4MI4JRmY1Xjmz-1IR6m4-O3npX_Y7rpicVvgcWdGkbezrL9-aeLq.jpg');">
+              <span class="bike-card-badge">Brand New</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2025 Panigale V4 SuperSport</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 1,103cc V4</span>
+                <span><i class="fa-solid fa-road"></i> 0 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Ducati Red</span>
+              </div>
+              <p>214 HP Desmosedici Stradale engine, Ã–hlins electronic suspension, and carbon aerodynamic wings.</p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$24,995 <small>+ tax & reg</small></div>
+                <a href="inventory.html" class="btn btn-outline btn-sm">Explore <i
+                    class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bike 3 -->
+          <div class="bike-card">
+            <div class="bike-card-image"
+              style="background-image: url('image/PCoF5qk_NPO3cW90H2mTHwCxYr7hpdOquRYVNfGIzcBTc1MH5s6NlvqxXN-pT5ZbuipFOiejQjZEYUfy7-vCYKFbGCQ__LYCQ_FnhsOIlNgZhzgGoGZrLwZYZ_TmkpCFo2n6f2xTFWMgn0SHlTriX7h_4tVibbiWMc3GwATXi1ZjqPP6Lc.jpg');">
+              <span class="bike-card-badge">Certified Pre-Owned</span>
+            </div>
+            <div class="bike-card-body">
+              <h3>2023 Tiger 1200 Rally Pro</h3>
+              <div class="bike-card-specs">
+                <span><i class="fa-solid fa-gauge-high"></i> 1,160cc Triple</span>
+                <span><i class="fa-solid fa-road"></i> 3,200 mi</span>
+                <span><i class="fa-solid fa-palette"></i> Khaki Green</span>
+              </div>
+              <p>T-Plane triple engine, Showa semi-active suspension, 21-inch tubeless spoked front wheel, and heated
+                seats.</p>
+              <div class="bike-card-footer">
+                <div class="bike-card-price">$16,800 <small>+ tax & reg</small></div>
+                <a href="inventory.html" class="btn btn-outline btn-sm">Explore <i
+                    class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5: SEASONAL MAINTENANCE PACKAGES
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Special Offers</span>
+          <h2>Seasonal Maintenance Packages</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="feature-card">
+            <img src="image/Spring Startup Prep.png" alt="Spring Startup Prep"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>Spring Startup Prep</h3>
+            <p>Oil change, battery load test, brake fluid check, tire pressure adjustment, and fuel system flush. Get
+              road ready!</p>
+          </div>
+
+          <div class="feature-card">
+            <img src="image/Winterization Package.png" alt="Winterization Package"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>Winterization Package</h3>
+            <p>Fuel stabilizer treatment, battery tender installation, tire flat-spotting prevention, and fogging oil
+              protection.</p>
+          </div>
+
+          <div class="feature-card">
+            <img src="image/Track-Day Inspection.png" alt="Track-Day Inspection"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>Track-Day Inspection</h3>
+            <p>Safety wire inspection, brake pad thickness check, suspension sag setup, and high-temp brake fluid flush.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <img src="image/Pre-Rally Safety Scan.png" alt="Pre-Rally Safety Scan"
+              style="width: calc(100% + 3.5rem); max-width: none; height: 160px; object-fit: cover; margin: -1.75rem -1.75rem 1.25rem -1.75rem; display: block;">
+            <h3>Pre-Rally Safety Scan</h3>
+            <p>Full 100-point inspection covering belt/chain drive, charging output, steering head bearings, and tire
+              tread depth.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 6: WORKSHOP GALLERY TOUR
+         ========================================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Tour MotoForge</span>
+          <h2>State-Of-The-Art Facility</h2>
+          <div class="racing-stripe-center"></div>
+        </div>
+
+        <div class="card-grid-4">
+          <div class="service-card">
+            <img src="image/10,000 Sq Ft Hub.png" alt="10,000 Sq Ft Hub"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 160px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3 style="margin-top:1rem;">10,000 Sq Ft Hub</h3>
+            <p>Climate-controlled workshop & showroom.</p>
+          </div>
+          <div class="service-card">
+            <img src="image/6 Hydraulic Lifts.png" alt="6 Hydraulic Lifts"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 160px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3 style="margin-top:1rem;">6 Hydraulic Lifts</h3>
+            <p>Dedicated technician bays.</p>
+          </div>
+          <div class="service-card">
+            <img src="image/Dynojet Chamber.png" alt="Dynojet Chamber"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 160px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3 style="margin-top:1rem;">Dynojet Chamber</h3>
+            <p>Load-bearing dyno room.</p>
+          </div>
+          <div class="service-card">
+            <img src="image/Rider Lounge.png" alt="Rider Lounge"
+              style="width: calc(100% + 4.5rem); max-width: none; height: 160px; object-fit: cover; margin: -2.25rem -2.25rem 1.5rem -2.25rem; display: block;">
+            <h3 style="margin-top:1rem;">Rider Lounge</h3>
+            <p>Complimentary coffee & Wi-Fi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- ==========================================
+       COMMON FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-motorcycle"></i></div>
+            <div class="logo-text">
+              MotoForge
+              <span>Service & Repair</span>
+            </div>
+          </a>
+          <p>Rider-owned and operated since 1992. Premier motorcycle servicing, dyno tuning, custom builds, and
+            certified pre-owned sales.</p>
+          <div style="margin-block: 1rem;">
+            <span class="shop-status-badge">Checking Status...</span>
+          </div>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home 1 (Classic)</a></li>
+            <li><a href="index2.html">Home 2 (Modern)</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services & Repair</a></li>
+            <li><a href="inventory.html">Bikes & Inventory</a></li>
+            <li><a href="contact.html">Contact & Directions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Synthetic Oil Change</a></li>
+            <li><a href="services.html">Brake Pad & Fluid Flush</a></li>
+            <li><a href="services.html">Tire Mounting & Balance</a></li>
+            <li><a href="services.html">ECU Dyno Remapping</a></li>
+            <li><a href="services.html">Custom Upgrades</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Shop Hours</h4>
+          <ul class="footer-links">
+            <li><span>Tue - Fri: 9:00 AM - 6:00 PM</span></li>
+            <li><span>Saturday: 9:00 AM - 4:00 PM</span></li>
+            <li><span>Sun - Mon: Closed (Ride Days)</span></li>
+            <li style="margin-top: 1rem;"><strong>Call: (717) 555-0142</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 MotoForge Service & Repair Shop. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <button id="back-to-top" class="btn btn-primary" title="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+</body>
+
+</html>
+
