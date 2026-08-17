@@ -872,6 +872,7 @@ html[dir="rtl"] .fa-arrow-left {
   margin-block: 1rem;
   padding-block: 0.75rem;
   border-block: 1px solid var(--border-color);
+  min-height: 5.5rem;
 }
 
 .bike-card-specs span {
@@ -945,7 +946,7 @@ html[dir="rtl"] .fa-arrow-left {
 
 .service-card h3 {
   margin-bottom: 0.75rem;
-  min-height: 3.8em; /* Exactly enough for 3 lines of text at line-height 1.2 */
+  min-height: 2.5em; /* Exactly enough for 2 lines of text at line-height 1.2 */
 }
 
 .service-card p {

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-theme="red" data-mode="dark" dir="ltr">
 <head>
   <meta charset="UTF-8">
@@ -11,30 +11,31 @@
 </head>
 <body>
 
-  <main style="display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 2rem;">
-    <div style="background: var(--bg-card, #1a1a1a); padding: 2.5rem; border-radius: 12px; width: 100%; max-width: 550px; border: 1px solid var(--border-color, #333); box-shadow: 0 10px 30px rgba(0,0,0,0.5); margin-top: 2rem;">
-      
-      <!-- Top Right Controls (In Normal Flow) -->
-      <div style="display: flex; justify-content: flex-end; gap: 1.25rem; align-items: center; margin-bottom: 1.5rem;">
-        <button id="mode-toggle-btn" title="Toggle Light/Dark Mode" style="background: none; border: none; color: var(--primary); font-size: 1.2rem; cursor: pointer; padding: 0;">
-          <i class="fa-solid fa-moon"></i>
+  <main style="display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 2rem; position: relative;">
+    
+    <!-- Top Right Controls (Fixed at Top Right) -->
+    <div style="position: absolute; top: 1.5rem; inset-inline-end: 2rem; display: flex; gap: 1.25rem; align-items: center; z-index: 100;">
+      <button id="mode-toggle-btn" title="Toggle Light/Dark Mode" style="background: none; border: none; color: var(--primary); font-size: 1.2rem; cursor: pointer; padding: 0;">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <div class="theme-select-wrapper" style="margin: 0; padding: 0;">
+        <button id="theme-toggle-btn" title="Choose Accent Color" style="background: none; border: none; color: var(--primary); font-size: 1.2rem; cursor: pointer; padding: 0;">
+          <i class="fa-solid fa-palette"></i>
         </button>
-        <div class="theme-select-wrapper" style="margin: 0; padding: 0;">
-          <button id="theme-toggle-btn" title="Choose Accent Color" style="background: none; border: none; color: var(--primary); font-size: 1.2rem; cursor: pointer; padding: 0;">
-            <i class="fa-solid fa-palette"></i>
-          </button>
-          <div id="theme-dropdown" class="theme-dropdown">
-            <div class="theme-opt" data-set-theme="red"><span class="theme-dot red"></span> Crimson Red</div>
-            <div class="theme-opt" data-set-theme="cyan"><span class="theme-dot cyan"></span> Neon Cyan</div>
-            <div class="theme-opt" data-set-theme="gold"><span class="theme-dot gold"></span> Gold & Amber</div>
-            <div class="theme-opt" data-set-theme="green"><span class="theme-dot green"></span> Kawasaki Green</div>
-            <div class="theme-opt" data-set-theme="purple"><span class="theme-dot purple"></span> Cyber Purple</div>
-          </div>
+        <div id="theme-dropdown" class="theme-dropdown">
+          <div class="theme-opt" data-set-theme="red"><span class="theme-dot red"></span> Crimson Red</div>
+          <div class="theme-opt" data-set-theme="cyan"><span class="theme-dot cyan"></span> Neon Cyan</div>
+          <div class="theme-opt" data-set-theme="gold"><span class="theme-dot gold"></span> Gold & Amber</div>
+          <div class="theme-opt" data-set-theme="green"><span class="theme-dot green"></span> Kawasaki Green</div>
+          <div class="theme-opt" data-set-theme="purple"><span class="theme-dot purple"></span> Cyber Purple</div>
         </div>
-        <button id="rtl-toggle-btn" title="Toggle LTR / RTL" style="background: none; border: none; color: var(--primary); font-size: 1.2rem; cursor: pointer; padding: 0;">
-          <i class="fa-solid fa-right-left"></i>
-        </button>
       </div>
+      <button id="rtl-toggle-btn" title="Toggle LTR / RTL" style="background: none; border: none; color: var(--primary); font-size: 1.2rem; cursor: pointer; padding: 0;">
+        <i class="fa-solid fa-right-left"></i>
+      </button>
+    </div>
+
+    <div style="background: var(--bg-card, #1a1a1a); padding: 2.5rem; border-radius: 12px; width: 100%; max-width: 550px; border: 1px solid var(--border-color, #333); box-shadow: 0 10px 30px rgba(0,0,0,0.5); margin-top: 2rem;">
 
       <!-- Website Name inside card -->
       <div style="display: flex; justify-content: center; margin-bottom: 1.5rem;">
