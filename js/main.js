@@ -120,22 +120,6 @@ function initRTLSystem() {
 function setDirection(dir) {
   document.documentElement.setAttribute('dir', dir);
   localStorage.setItem('motoforge_dir', dir);
-
-  const btnText = document.querySelector('#rtl-toggle-btn span');
-  if (btnText) {
-    btnText.textContent = dir === 'ltr' ? 'العربية (RTL)' : 'English (LTR)';
-  }
-
-  // Update Nav links labels dynamically
-  const dict = translations[dir];
-  if (dict) {
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      if (dict[key]) {
-        el.innerHTML = dict[key];
-      }
-    });
-  }
 }
 
 /* --------------------------------------------------------------------------

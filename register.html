@@ -11,32 +11,31 @@
 </head>
 <body>
 
-  <!-- Top Right Controls -->
-  <div style="position: absolute; top: 1.5rem; inset-inline-end: 1.5rem; display: flex; gap: 0.5rem; align-items: center; z-index: 100;">
-    <button id="rtl-toggle-btn" class="btn btn-outline btn-sm" title="Toggle LTR / RTL">
-      <i class="fa-solid fa-globe"></i>
-      <span style="margin-inline-start: 4px;">العربية</span>
-    </button>
-    <div class="theme-select-wrapper">
-      <button id="theme-toggle-btn" class="control-btn" title="Choose Accent Color">
-        <i class="fa-solid fa-palette"></i>
-      </button>
-      <div id="theme-dropdown" class="theme-dropdown">
-        <div class="theme-opt" data-set-theme="red"><span class="theme-dot red"></span> Crimson Red</div>
-        <div class="theme-opt" data-set-theme="cyan"><span class="theme-dot cyan"></span> Neon Cyan</div>
-        <div class="theme-opt" data-set-theme="gold"><span class="theme-dot gold"></span> Gold & Amber</div>
-        <div class="theme-opt" data-set-theme="green"><span class="theme-dot green"></span> Kawasaki Green</div>
-        <div class="theme-opt" data-set-theme="purple"><span class="theme-dot purple"></span> Cyber Purple</div>
-      </div>
-    </div>
-    <button id="mode-toggle-btn" class="control-btn" title="Toggle Light/Dark Mode">
-      <i class="fa-solid fa-sun"></i>
-    </button>
-  </div>
-
   <main style="display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 2rem;">
-    <div style="background: var(--bg-card, #1a1a1a); padding: 3rem; border-radius: 12px; width: 100%; max-width: 450px; border: 1px solid var(--border-color, #333); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+    <div style="background: var(--bg-card, #1a1a1a); padding: 2.5rem; border-radius: 12px; width: 100%; max-width: 550px; border: 1px solid var(--border-color, #333); box-shadow: 0 10px 30px rgba(0,0,0,0.5); margin-top: 2rem;">
       
+      <!-- Top Right Controls (In Normal Flow) -->
+      <div style="display: flex; justify-content: flex-end; gap: 1.25rem; align-items: center; margin-bottom: 1.5rem;">
+        <button id="mode-toggle-btn" title="Toggle Light/Dark Mode" style="background: none; border: none; color: var(--primary); font-size: 1.2rem; cursor: pointer; padding: 0;">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <div class="theme-select-wrapper" style="margin: 0; padding: 0;">
+          <button id="theme-toggle-btn" title="Choose Accent Color" style="background: none; border: none; color: var(--primary); font-size: 1.2rem; cursor: pointer; padding: 0;">
+            <i class="fa-solid fa-palette"></i>
+          </button>
+          <div id="theme-dropdown" class="theme-dropdown">
+            <div class="theme-opt" data-set-theme="red"><span class="theme-dot red"></span> Crimson Red</div>
+            <div class="theme-opt" data-set-theme="cyan"><span class="theme-dot cyan"></span> Neon Cyan</div>
+            <div class="theme-opt" data-set-theme="gold"><span class="theme-dot gold"></span> Gold & Amber</div>
+            <div class="theme-opt" data-set-theme="green"><span class="theme-dot green"></span> Kawasaki Green</div>
+            <div class="theme-opt" data-set-theme="purple"><span class="theme-dot purple"></span> Cyber Purple</div>
+          </div>
+        </div>
+        <button id="rtl-toggle-btn" title="Toggle LTR / RTL" style="background: none; border: none; color: var(--primary); font-size: 1.2rem; cursor: pointer; padding: 0;">
+          <i class="fa-solid fa-right-left"></i>
+        </button>
+      </div>
+
       <!-- Website Name inside card -->
       <div style="display: flex; justify-content: center; margin-bottom: 1.5rem;">
         <a href="index.html" class="logo" style="text-decoration: none;">
@@ -75,6 +74,13 @@
           </div>
         </div>
         
+        <div style="margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 0.5rem;">
+          <input type="checkbox" id="terms" required style="width: 1rem; height: 1rem; margin-top: 0.25rem; cursor: pointer; flex-shrink: 0;">
+          <label for="terms" style="font-size: 0.9rem; color: var(--text-muted); cursor: pointer; line-height: 1.5;">
+            I agree to the <a href="#" class="primary-text" style="text-decoration: none; font-weight: bold;">Terms of Service</a> & <a href="#" class="primary-text" style="text-decoration: none; font-weight: bold;">Privacy Policy</a>
+          </label>
+        </div>
+        
         <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem; margin-top: 0.5rem;">Register</button>
       </form>
       
@@ -102,16 +108,5 @@
   </main>
 
   <script src="js/main.js"></script>
-
-  <button id="back-to-top" class="btn btn-primary" title="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
