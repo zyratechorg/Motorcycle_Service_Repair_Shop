@@ -1327,6 +1327,7 @@ html[dir="rtl"] .fa-arrow-left {
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
+    justify-content: center;
     gap: 1rem;
     width: 100%;
     margin-top: 1rem;
